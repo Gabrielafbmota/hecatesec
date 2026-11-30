@@ -8,9 +8,11 @@ Snapshot inicial do [backlog oficial](https://docs.google.com/document/d/1wX9c1z
 - [x] G0-02 — Pasta oficial do Drive e acesso verificado.
 - [x] G0-03 — Sete pastas no Drive.
 - [x] G0-04 — README, roadmap, backlog e ADRs publicados e verificados no Drive.
-- [ ] G0-05 — Definir GitHub, validar bootstrap local e publicação remota.
+- [x] G0-05 — GitHub definido, bootstrap local e publicação remota verificados.
 - [ ] G0-06 — Aprovar identidade visual definitiva e arquivar no Drive.
 - [x] G0-07 — Resumo de referência CE-Cyber arquivado no Grimoire do Drive.
+
+- [x] G0-08 — Diretriz de aprendizado aprovada nas instruções do ChatGPT; registrada nesta proposta de atualização.
 
 ## G1 — Grimoire
 
