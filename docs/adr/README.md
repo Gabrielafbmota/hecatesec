@@ -9,4 +9,7 @@ Fonte oficial: [Registro de decisões no Drive](https://docs.google.com/document
 - ADR-005 — Metodologia inicial de Threat Modeling (baseline).
 - ADR-006 — Convenções de IDs e versionamento (proposto).
 
+- ADR-007 — Aprendizado orientado por conceitos (aprovado em 30/11/2026): teoria, discussão e autorização antes da prática; registro de aprendizagem e evidências.
+- ADR-008 — GitHub oficial publicado (fato verificado): https://github.com/Gabrielafbmota/hecatesec; visibilidade pública observada, sem decisão explícita de manutenção dessa visibilidade.
+
 Novas decisões devem registrar contexto, alternativas, decisão, status e consequências. Não substituir registros aprovados sem justificativa e autorização.
