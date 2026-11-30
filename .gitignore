@@ -1,0 +1,41 @@
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Node
+node_modules/
+dist/
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+# Evidências e artefatos locais (publicar apenas versões sanitizadas)
+**/evidence/raw/
+**/reports/raw/
+*.pcap
+*.pcapng
+*.har
+*.log
+# IDE / SO
+.idea/
+.vscode/
+.DS_Store
